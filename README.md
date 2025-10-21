@@ -1,7 +1,7 @@
 # Wake-aware CF → Expansion & Revenue (toy demo)
 
 **Author:** Mehran Tayefinasrabad  
-**GitHub:** https://github.com/Mehrantnasr/wake-cf-expansion-demo  
+**GitHub:** https://github.com/Mehrantnasr/
 **Affiliation:** PhD applicant (international student)
 
 ---
