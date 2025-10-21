@@ -1,0 +1,3 @@
+Gaussian U2_over at 6.0D, TI=8%, Ct=0.8: 0.727
+Avg CF baseline=0.664, wake=0.528, delta=-0.136
+Revenue baseline=2214.2, wake=1759.3, delta=-454.9

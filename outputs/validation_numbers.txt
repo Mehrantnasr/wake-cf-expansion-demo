@@ -1,0 +1,4 @@
+Inputs: D=120.0 m, Ct=0.8
+epsilon from Ct: 0.2544 (dimensionless, σ/D intercept)
+k* for TI=6%: 0.0267
+k* for TI=12%: 0.0497
